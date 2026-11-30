@@ -4,12 +4,17 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/dj/",
+      "destination": "/djandevents/",
       "permanent": false
     },
     {
       "source": "/dj",
-      "destination": "/dj/",
+      "destination": "/djandevents/",
+      "permanent": false
+    },
+    {
+      "source": "/dj/",
+      "destination": "/djandevents/",
       "permanent": false
     },
     {
@@ -25,11 +30,11 @@
   ],
   "rewrites": [
     {
-      "source": "/dj/",
+      "source": "/djandevents/",
       "destination": "https://landing-page-dj-six.vercel.app/"
     },
     {
-      "source": "/dj/:path*",
+      "source": "/djandevents/:path*",
       "destination": "https://landing-page-dj-six.vercel.app/:path*"
     },
     {
