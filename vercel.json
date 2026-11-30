@@ -63,8 +63,8 @@
       "destination": "https://landing-page-wellnes-b3fd.vercel.app/"
     },
     {
-      "source": "/wellness/:path*",
-      "destination": "https://landing-page-wellnes-b3fd.vercel.app/:path*"
-    }
+  "source": "/wellness/:path*",
+  "destination": "https://landing-page-wellnes-b3fd.vercel.app/:path*"
+}
   ]
 }
