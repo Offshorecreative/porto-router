@@ -26,6 +26,11 @@
       "source": "/fashion",
       "destination": "/fashion/",
       "permanent": false
+    },
+    {
+      "source": "/wellness",
+      "destination": "/wellness/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -52,6 +57,14 @@
     {
       "source": "/fashion/:path*",
       "destination": "https://fashion-eight-fawn.vercel.app/:path*"
+    },
+    {
+      "source": "/wellness/",
+      "destination": "https://landing-page-wellnes-b3fd.vercel.app/"
+    },
+    {
+      "source": "/wellness/:path*",
+      "destination": "https://landing-page-wellnes-b3fd.vercel.app/:path*"
     }
   ]
 }
