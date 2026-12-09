@@ -28,8 +28,8 @@
       "permanent": false
     },
     {
-      "source": "/wellness",
-      "destination": "/wellness/",
+      "source": "/marketplace",
+      "destination": "/marketplace/",
       "permanent": false
     }
   ],
@@ -59,12 +59,12 @@
       "destination": "https://fashion-eight-fawn.vercel.app/:path*"
     },
     {
-      "source": "/wellness/",
-      "destination": "https://landing-page-wellnes-b3fd.vercel.app/"
+      "source": "/marketplace/",
+      "destination": "https://landing-page-marketplace-coral.vercel.app/"
     },
     {
-  "source": "/wellness/:path*",
-  "destination": "https://landing-page-wellnes-b3fd.vercel.app/:path*"
-}
+      "source": "/marketplace/:path*",
+      "destination": "https://landing-page-marketplace-coral.vercel.app/:path*"
+    }
   ]
 }
